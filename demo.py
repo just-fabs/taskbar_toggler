@@ -17,4 +17,4 @@ def unhide_taskbar():
         )
 
 if __name__ == "__main__":
-    unhide_taskbar()
+    unhide_taskbar() #check if the taskbar is hidden and unhide it
